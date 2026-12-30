@@ -1,0 +1,37 @@
+COMMAND MODE
+============
+
+  SUPER + /      open command mode
+  type + Enter   run the command
+  Esc            close the box without running anything
+  :q             close this page
+
+Names are not case sensitive. Unknown names show UNKNOWN COMMAND.
+
+COMMANDS
+========
+
+  man            this page
+  wifi           network settings (nmtui)
+  load           cpu, memory, disk and network (btop)
+  monitors       arrange displays (hyprmon)
+  git            lazygit in ~/.config
+  google         Google Workspace CLI (gws)
+  scope          oscilloscope (scope-tui)
+  music          music player (termusic)
+  audio          pipewire mixer (wiremix)
+  remote         RustDesk to remoteHost in Commands.qml
+
+  vol <0-100>    set volume
+  mute           toggle mute
+  bright <1-100> set brightness
+  wall <path>    change wallpaper
+  shot           select area, copy screenshot
+  play / pause   control media
+  next / prev    change track
+
+  lock           lock screen
+  sleep          suspend
+  logout         end the session
+  reboot         restart at once, no confirmation
+  poweroff       shut down at once, no confirmation
